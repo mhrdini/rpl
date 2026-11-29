@@ -216,14 +216,17 @@ fn main() {
     // 1st problem: want to have multiple threads access the Mutex counter
     // 2nd problem: usually use Rc<T> to have multiple ownership, but Rc<T>
     // is not safe to share across threads
-    // - why unsafe: by way of not having the concurrency primitives needed to
-    //   make sure changes to the reference count can't be interrupted by
-    //   another thread -> potential wrong counts -> bugs that could lead to
-    //   memory leaks or a value being dropped before we're done with it
+    // - why unsafe:
+    //   -> by way of not having the concurrency primitives needed to make sure
+    //      changes to the reference count can't be interrupted by another
+    //      thread
+    //   -> potential wrong counts
+    //   -> bugs that could lead to memory leaks or a value being dropped before
+    //      we're done with it
 
     // solution: Arc<T> from std::sync
     // - like a thread-safe Rc<T>, keeps track of # of references pointing to it
-    // - but using ATOMICS (see std::sync::atomic module), which are THREAD-SAFE
+    // - but uses ATOMICS (see std::sync::atomic module), which are THREAD-SAFE
     // - call Arc::clone to increment the strong count
 
     /* Interior mutability                                                    */
