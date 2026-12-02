@@ -69,7 +69,7 @@ Knowledge _Rust for Rustaceans_ assumes.
 - [x] **18.1** Characteristics of OO languages
 - [x] **18.2** Trait objects
 - [x] **19 Patterns and Matching**
-- [ ] **20.1** Unsafe Rust
+- [x] **20.1** Unsafe Rust
 - [ ] **20.2** Advanced Traits
 - [ ] **20.3** Advanced Types
 - [ ] **20.4** Advanced Functions and Closures
