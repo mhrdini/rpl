@@ -24,6 +24,8 @@ fn main() {
     for handle in handles {
         // TODO: Collect the results of all threads into the `results` vector.
         // Use the `JoinHandle` struct which is returned by `thread::spawn`.
+        let n = handle.join().unwrap();
+        results.push(n);
     }
 
     if results.len() != 10 {

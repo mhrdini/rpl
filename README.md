@@ -65,10 +65,10 @@ Knowledge _Rust for Rustaceans_ assumes.
   - [x] 15.1 `Box<T>` · 15.2 `Deref` · 15.3 `Drop`
   - [x] 15.4 `Rc<T>` · 15.5 `RefCell<T>` and interior mutability · 15.6 Reference cycles
 - [x] **16 Fearless Concurrency**
-- [ ] **17 Async and Await** ← **_current_**
-- [ ] **18.1** Characteristics of OO languages
-- [ ] **18.2** Trait objects
-- [ ] **19 Patterns and Matching**
+- [x] **17 Async and Await** ← **_current_**
+- [x] **18.1** Characteristics of OO languages
+- [x] **18.2** Trait objects
+- [x] **19 Patterns and Matching**
 - [ ] **20.1** Unsafe Rust
 - [ ] **20.2** Advanced Traits
 - [ ] **20.3** Advanced Types
